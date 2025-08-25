@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Creative Developer</title>
+  <meta name="description" content="Creative developer building animation‑driven, high‑impact sites.">
+  <meta property="og:title" content="Your Name — Creative Developer">
+  <meta property="og:description" content="Creative developer building animation‑driven, high‑impact sites.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f40c3f">
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f40c3f'/%3E%3Ctext x='32' y='40' font-size='28' text-anchor='middle' fill='white' font-family='system-ui,sans-serif'%3EYN%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">Your&nbsp;Name</span>
+      </a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="top" class="hero section">
+      <div class="hero__inner">
+        <h1 class="hero__title reveal">
+          Creative&nbsp;<span class="accent">Developer</span><br>
+          crafting animation‑driven, high‑impact sites.
+        </h1>
+        <p class="hero__kicker reveal">Available for select collaborations — remote / worldwide.</p>
+        <div class="hero__ctas reveal">
+          <a class="btn btn--primary magnet" href="#contact">Start a project</a>
+          <a class="btn btn--ghost" href="#work">See work</a>
+        </div>
+        <ul class="stats reveal" aria-label="Highlights">
+          <li><strong>15+</strong> years</li>
+          <li><strong>140+</strong> projects</li>
+          <li><strong>Animation‑first</strong> approach</li>
+        </ul>
+      </div>
+      <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section__head">
+        <h2 class="section__title">Selected work</h2>
+        <p class="section__desc">A few recent projects. More on request.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal">
+          <a class="card__link" href="#" aria-label="Project One">
+            <div class="thumb" data-title="PROJECT ONE" data-tags="WebGL · GSAP"></div>
+            <div class="card__body">
+              <h3>Project One</h3>
+              <p>Immersive launch site with 3D gallery and buttery scroll choreography.</p>
+              <span class="chip">Case study</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <a class="card__link" href="#" aria-label="Project Two">
+            <div class="thumb" data-title="PROJECT TWO" data-tags="Brand · Motion"></div>
+            <div class="card__body">
+              <h3>Project Two</h3>
+              <p>Motion‑led storytelling for a culture‑first brand. Snappy, tactile UI.</p>
+              <span class="chip">Live</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <a class="card__link" href="#" aria-label="Project Three">
+            <div class="thumb" data-title="PROJECT THREE" data-tags="E‑commerce · React"></div>
+            <div class="card__body">
+              <h3>Project Three</h3>
+              <p>High‑performance shop with playful micro‑interactions and smooth checkout.</p>
+              <span class="chip">In progress</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section__head">
+        <h2 class="section__title">About</h2>
+      </div>
+      <div class="about reveal">
+        <p>I collaborate with agencies and designers to craft memorable user experiences and bring concepts to life with a thoughtful layer of motion.</p>
+        <p>Toolbox: HTML/CSS/JS, GSAP, WebGL/Three.js, Astro/Vite, React. I value accessibility, performance, and expressive details.</p>
+      </div>
+
+      <div class="awards reveal" aria-label="Notable recognition">
+        <h3 class="awards__title">Selected recognition</h3>
+        <ul class="awards__list">
+          <li>Webby — Best Home Page (Winner)</li>
+          <li>Awwwards — SOTD / Developer Award</li>
+          <li>CSSDA — WOTD</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--cta">
+      <h2 class="section__title reveal">Let’s build something memorable.</h2>
+      <p class="reveal">Tell me about your goals, constraints, and the impact you want.</p>
+      <a class="btn btn--primary btn--xl magnet reveal" href="mailto:hello@example.com">hello@example.com</a>
+      <ul class="social reveal">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="Twitter / X">X</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Built with care.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
